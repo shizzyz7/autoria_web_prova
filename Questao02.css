@@ -1,0 +1,57 @@
+body {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.container {
+    width: 450px;
+    height: 400px;
+    background-color: yellow;
+    position: relative;
+    z-index: 0;
+}
+
+.caixa1 {
+    width: 48%;
+    height: 55%;
+    background-color: rgb(3, 7, 255);
+    position: absolute;
+    display: flex;
+    z-index: 2;
+}
+
+.caixa2 {
+    width: 70%;
+    height: 60%;
+    background-color: rgb(24, 255, 3);
+    position: absolute;
+    display: flex;
+    z-index: 1;
+    top: 40%;
+    left: 30%;
+}
+
+.caixa3 {
+    width: 75%;
+    height: 75%;
+    background-color: rgb(3, 7, 255);
+    position: absolute;
+    display: flex;
+    top: 25%;
+    left: 25%;
+    z-index: 3;
+}
+
+.caixa4 {
+    width: 65%;
+    height: 142%;
+    background-color: rgb(3, 7, 255);
+    position: absolute;
+    display: flex;
+    bottom: 80%;
+    left: 35%;
+    z-index: 4;
+}
+
+
